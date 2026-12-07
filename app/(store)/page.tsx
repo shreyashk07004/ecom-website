@@ -77,7 +77,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <Hero products={heroProducts} />
+      {heroProducts.length > 0 && <Hero products={heroProducts} />}
       <StatsBand />
 
       {/* Category tiles */}
