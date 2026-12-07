@@ -5,6 +5,7 @@ import { put } from "@vercel/blob";
 import { NextResponse } from "next/server";
 import { jsonError } from "@/lib/api";
 import { getSessionUser } from "@/lib/auth";
+import { blobPathFor, isBlobStorageEnabled } from "@/lib/uploads";
 
 const ALLOWED: Record<string, string> = { "image/png": ".png", "image/jpeg": ".jpg", "image/webp": ".webp" };
 
@@ -19,17 +20,15 @@ export async function POST(req: Request) {
   if (file.size > 3 * 1024 * 1024) return jsonError("Images must be under 3 MB");
   const name = `${Date.now()}-${crypto.randomBytes(4).toString("hex")}${ext}`;
 
-  // Vercel: store in Vercel Blob (the serverless file system is read-only). On Vercel the SDK
-  // authenticates with BLOB_STORE_ID + the project's OIDC token; elsewhere it can use
-  // BLOB_READ_WRITE_TOKEN.
-  if (process.env.VERCEL || process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_TOKEN) {
+  // Vercel: store in the (private) Vercel Blob store; served back through /api/uploads/<name>.
+  if (isBlobStorageEnabled()) {
     try {
-      const blob = await put(`uploads/${name}`, file, { access: "public", contentType: file.type });
-      return NextResponse.json({ url: blob.url });
+      await put(blobPathFor(name), file, { access: "private", contentType: file.type, addRandomSuffix: false });
     } catch (e) {
       console.error(e);
       return jsonError("Upload failed. Please try again.", 502);
     }
+    return NextResponse.json({ url: `/api/uploads/${name}` });
   }
 
   // Local development without a Blob token: save to public/uploads.
