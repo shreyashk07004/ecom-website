@@ -19,8 +19,10 @@ export async function POST(req: Request) {
   if (file.size > 3 * 1024 * 1024) return jsonError("Images must be under 3 MB");
   const name = `${Date.now()}-${crypto.randomBytes(4).toString("hex")}${ext}`;
 
-  // Vercel: store in Vercel Blob (the serverless file system is read-only).
-  if (process.env.BLOB_READ_WRITE_TOKEN) {
+  // Vercel: store in Vercel Blob (the serverless file system is read-only). On Vercel the SDK
+  // authenticates with BLOB_STORE_ID + the project's OIDC token; elsewhere it can use
+  // BLOB_READ_WRITE_TOKEN.
+  if (process.env.VERCEL || process.env.BLOB_STORE_ID || process.env.BLOB_READ_WRITE_TOKEN) {
     try {
       const blob = await put(`uploads/${name}`, file, { access: "public", contentType: file.type });
       return NextResponse.json({ url: blob.url });
