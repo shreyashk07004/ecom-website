@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Sweets &amp; Laddoos"><title>Sweets &amp; Laddoos</title>
+      
+  <rect width="600" height="600" fill="#F6F9FC"/>
+  <circle cx="300" cy="300" r="250" fill="#7b96b0" fill-opacity="0.08"/>
+  <ellipse cx="300" cy="545" rx="190" ry="18" fill="#0D253D" fill-opacity="0.10"/>
+      <path d="M130,230 L300,180 L470,230 L470,470 L300,525 L130,470 Z" fill="#F6F9FC"/>
+      <path d="M300,250 L470,230 L470,470 L300,525 Z" fill="#E3E8EE"/>
+      <path d="M130,230 L300,180 L470,230 L300,250 Z" fill="#0D253D"/>
+      <path d="M215,205 L385,205" stroke="#E3E8EE" stroke-width="10"/>
+      <path d="M300,180 L300,250" stroke="#E3E8EE" stroke-width="10"/>
+      <g transform="translate(0 0)">
+        <circle cx="232" cy="215" r="20" fill="#E3E8EE"/>
+        <circle cx="262" cy="200" r="14" fill="#f7fcff"/>
+      </g>
+      <rect x="140" y="270" width="150" height="70" rx="30" fill="#FFFFFF" transform="skewY(4)"/>
+      <clipPath id="w-sweets-laddooscat"><rect x="140" y="270" width="150" height="70" rx="30" transform="skewY(4)"/></clipPath>
+      <g clip-path="url(#w-sweets-laddooscat)"><circle cx="229" cy="311" r="13" fill="#7b96b0" stroke="#4e6983" stroke-width="1.2"/><circle cx="195" cy="326" r="13" fill="#85a0ba" stroke="#4e6983" stroke-width="1.2"/><circle cx="148" cy="299" r="15" fill="#7b96b0" stroke="#4e6983" stroke-width="1.2"/><circle cx="197" cy="294" r="11" fill="#708ba5" stroke="#4e6983" stroke-width="1.2"/><circle cx="205" cy="305" r="11" fill="#7b96b0" stroke="#4e6983" stroke-width="1.2"/><circle cx="140" cy="308" r="14" fill="#819cb6" stroke="#4e6983" stroke-width="1.2"/><circle cx="273" cy="290" r="16" fill="#7c97b1" stroke="#4e6983" stroke-width="1.2"/><circle cx="190" cy="351" r="15" fill="#69849e" stroke="#4e6983" stroke-width="1.2"/><circle cx="212" cy="284" r="11" fill="#85a0ba" stroke="#4e6983" stroke-width="1.2"/><circle cx="151" cy="290" r="12" fill="#7590aa" stroke="#4e6983" stroke-width="1.2"/><circle cx="276" cy="298" r="15" fill="#7b96b0" stroke="#4e6983" stroke-width="1.2"/><circle cx="285" cy="349" r="12" fill="#7a95af" stroke="#4e6983" stroke-width="1.2"/><circle cx="146" cy="344" r="12" fill="#7e99b3" stroke="#4e6983" stroke-width="1.2"/><circle cx="213" cy="292" r="15" fill="#849fb9" stroke="#4e6983" stroke-width="1.2"/></g>
+      
+  <g>
+    <rect x="140" y="360" width="150" height="130" rx="10" fill="#0D253D"/>
+    <rect x="147" y="367" width="136" height="116" rx="5" fill="none" stroke="#E3E8EE" stroke-width="1.5" stroke-opacity="0.8"/>
+    <text x="215" y="394" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="3" fill="#E3E8EE">KESAR &amp; CO.</text>
+    <path d="M185,404 h60" stroke="#E3E8EE" stroke-width="1.2"/>
+    <text x="215" y="426.7" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF">Sweets &amp;</text><text x="215" y="456.9" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF">Laddoos</text>
+    <text x="215" y="472" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="11.5" letter-spacing="1.5" fill="#FFFFFF" fill-opacity="0.85">PURE GHEE</text>
+  </g>
+      <text x="385" y="370" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="20" font-style="italic" fill="#0D253D" transform="skewY(-7) translate(0 45)">Since 1998</text></svg>

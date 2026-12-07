@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Sugar-free Date &amp; Nut Laddoo"><title>Sugar-free Date &amp; Nut Laddoo</title>
+      <ellipse cx="300" cy="545" rx="190" ry="18" fill="#0D253D" fill-opacity="0.18"/>
+      <path d="M130,230 L300,180 L470,230 L470,470 L300,525 L130,470 Z" fill="#F6F9FC"/>
+      <path d="M300,250 L470,230 L470,470 L300,525 Z" fill="#E3E8EE"/>
+      <path d="M130,230 L300,180 L470,230 L300,250 Z" fill="#0D253D"/>
+      <path d="M215,205 L385,205" stroke="#E3E8EE" stroke-width="10"/>
+      <path d="M300,180 L300,250" stroke="#E3E8EE" stroke-width="10"/>
+      <g transform="translate(0 0)">
+        <circle cx="232" cy="215" r="20" fill="#E3E8EE"/>
+        <circle cx="262" cy="200" r="14" fill="#f7fcff"/>
+      </g>
+      <rect x="140" y="270" width="150" height="70" rx="30" fill="#FFFFFF" transform="skewY(4)"/>
+      <clipPath id="w-date-nut-laddoo"><rect x="140" y="270" width="150" height="70" rx="30" transform="skewY(4)"/></clipPath>
+      <g clip-path="url(#w-date-nut-laddoo)"><circle cx="191" cy="335" r="12" fill="#243d55" stroke="#000a22" stroke-width="1.2"/><circle cx="168" cy="352" r="15" fill="#2f4860" stroke="#000a22" stroke-width="1.2"/><circle cx="289" cy="292" r="14" fill="#1d364e" stroke="#000a22" stroke-width="1.2"/><circle cx="243" cy="304" r="13" fill="#213a52" stroke="#000a22" stroke-width="1.2"/><circle cx="227" cy="310" r="12" fill="#102941" stroke="#000a22" stroke-width="1.2"/><circle cx="161" cy="290" r="15" fill="#2e475f" stroke="#000a22" stroke-width="1.2"/><circle cx="233" cy="296" r="10" fill="#0b243c" stroke="#000a22" stroke-width="1.2"/><circle cx="160" cy="305" r="12" fill="#274058" stroke="#000a22" stroke-width="1.2"/><circle cx="261" cy="289" r="15" fill="#112a42" stroke="#000a22" stroke-width="1.2"/><circle cx="258" cy="326" r="12" fill="#243d55" stroke="#000a22" stroke-width="1.2"/><circle cx="213" cy="341" r="16" fill="#2c455d" stroke="#000a22" stroke-width="1.2"/><circle cx="168" cy="291" r="12" fill="#2e475f" stroke="#000a22" stroke-width="1.2"/><circle cx="215" cy="349" r="13" fill="#1a334b" stroke="#000a22" stroke-width="1.2"/><circle cx="145" cy="346" r="11" fill="#2e475f" stroke="#000a22" stroke-width="1.2"/></g>
+      
+  <g>
+    <rect x="140" y="360" width="150" height="130" rx="10" fill="#0D253D"/>
+    <rect x="147" y="367" width="136" height="116" rx="5" fill="none" stroke="#E3E8EE" stroke-width="1.5" stroke-opacity="0.8"/>
+    <text x="215" y="394" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="3" fill="#E3E8EE">KESAR &amp; CO.</text>
+    <path d="M185,404 h60" stroke="#E3E8EE" stroke-width="1.2"/>
+    <text x="215" y="416.6" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="21" font-weight="400" fill="#FFFFFF">Sugar-free</text><text x="215" y="440.1" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="21" font-weight="400" fill="#FFFFFF">Date &amp; Nut</text><text x="215" y="463.6" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="21" font-weight="400" fill="#FFFFFF">Laddoo</text>
+    <text x="215" y="472" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="11.5" letter-spacing="1.5" fill="#FFFFFF" fill-opacity="0.85">PURE GHEE</text>
+  </g>
+      <text x="385" y="370" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="20" font-style="italic" fill="#0D253D" transform="skewY(-7) translate(0 45)">Since 1998</text></svg>

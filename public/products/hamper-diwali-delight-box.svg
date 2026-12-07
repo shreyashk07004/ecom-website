@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="Diwali Delight Box gift hamper"><title>Diwali Delight Box gift hamper</title>
+      
+  <rect width="600" height="600" fill="#F6F9FC"/>
+  <circle cx="300" cy="300" r="250" fill="#1a324a" fill-opacity="0.08"/>
+  <ellipse cx="300" cy="545" rx="190" ry="18" fill="#0D253D" fill-opacity="0.10"/>
+      <rect x="130" y="250" width="340" height="275" rx="14" fill="#1a324a"/>
+      <rect x="115" y="205" width="370" height="70" rx="12" fill="#304860"/>
+      <rect x="280" y="205" width="40" height="320" fill="#E3E8EE"/>
+      <rect x="115" y="228" width="370" height="0" fill="#E3E8EE"/>
+      <path d="M300,205 C250,150 200,150 215,190 C225,215 280,210 300,205 Z" fill="#E3E8EE" stroke="#bbc0c6" stroke-width="2"/>
+      <path d="M300,205 C350,150 400,150 385,190 C375,215 320,210 300,205 Z" fill="#E3E8EE" stroke="#bbc0c6" stroke-width="2"/>
+      <circle cx="300" cy="203" r="14" fill="#cacfd5"/>
+      <rect x="160" y="320" width="100" height="150" rx="8" fill="#FFFFFF" opacity="0.18"/>
+      
+  <g>
+    <rect x="340" y="300" width="115" height="190" rx="8" fill="#0D253D"/>
+    <rect x="347" y="307" width="101" height="176" rx="3" fill="none" stroke="#E3E8EE" stroke-width="1.5" stroke-opacity="0.8"/>
+    <text x="397.5" y="334" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="13" font-weight="400" letter-spacing="3" fill="#E3E8EE">KESAR &amp; CO.</text>
+    <path d="M367.5,344 h60" stroke="#E3E8EE" stroke-width="1.2"/>
+    <text x="397.5" y="411.3" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="20" font-weight="400" fill="#FFFFFF">Diwali</text>
+    <text x="397.5" y="472" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="11.5" letter-spacing="1.5" fill="#FFFFFF" fill-opacity="0.85">GIFT</text>
+  </g>
+      <text x="210" y="460" text-anchor="middle" font-family="sohne-var, Inter, 'SF Pro Display', system-ui, sans-serif" font-size="22" font-style="italic" fill="#FFFFFF">Kesar &amp; Co.</text></svg>
